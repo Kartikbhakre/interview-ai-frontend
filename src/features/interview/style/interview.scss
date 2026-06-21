@@ -1,0 +1,44 @@
+@use "sass:color";
+
+// ── Shared Variables ────────────────────────────────
+$bg-page: #0d1117;
+$bg-card: #161b22;
+$bg-panel: #1c2230;
+$bg-input: #1e2535;
+$border-color: #2a3348;
+$text-primary: #e6edf3;
+$text-muted: #7d8590;
+$accent: #ff2d78;
+
+$severity-high: #ff4d4d;
+$severity-medium: #f5a623;
+$severity-low: #3fb950;
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+// ── Question Card ────────────────────────────────────
+.q-card {
+  background-color: $bg-panel;
+  border: 1px solid $border-color;
+  border-radius: 0.6rem;
+
+  &:hover {
+    border-color: color.adjust($border-color, $lightness: 8%);
+  }
+
+  &__section p {
+    font-size: 0.835rem;
+    color: color.adjust($text-muted, $lightness: 15%);
+    line-height: 1.6;
+  }
+}
+
+// ── Roadmap ─────────────────────────────────────────
+.roadmap-day {
+  &__tasks li {
+    font-size: 0.845rem;
+    color: color.adjust($text-muted, $lightness: 12%);
+  }
+}
